@@ -76,10 +76,13 @@ summary:focus-visible {
     color: #fff;
 }
 
+
 .header-content,
 .footer-content {
     padding: 16px 0;
 }
+
+
 
 .site-name {
     font-family: Georgia, serif;
@@ -221,7 +224,11 @@ details p {
     gap: 6px;
 }
 
-/* Tablet */
+
+
+/* Tablet and Mobile*/
+
+
 @media (min-width: 640px) {
     .header-content,
     .footer-content {
@@ -252,6 +259,15 @@ details p {
     }
 }
 
+.gallery-list img {
+    display: block;
+    max-width: 100%;
+    max-height: 280px;
+    width: auto;
+    height: auto;
+    margin: 0 auto 12px;
+}
+
 /* Desktop */
 @media (min-width: 1024px) {
     h1 {
@@ -270,4 +286,25 @@ details p {
     .gallery-list .content-card {
         width: 31%;
     }
+}
+
+.service-link {
+    color: #68256d;
+    text-decoration: underline;
+}
+
+.service-link:hover,
+.service-link:focus-visible {
+    color: #38243e;
+    background-color: #f4dcfa;
+}
+
+.service-cards .content-card {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.service-cards .content-card:hover,
+.service-cards .content-card:focus-within {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
 }
