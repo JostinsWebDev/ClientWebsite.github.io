@@ -1,16 +1,26 @@
 * {
     box-sizing: border-box;
 }
+/*this selects all elements and I used border box to allow for padding and borders to count toward the width*/
+
+
 
 body {
-    min-height: 100vh;
+    min-height: 100px;
     margin: 0;
     display: flex;
     flex-direction: column;
-    background-color: #fcf8ff;
+    /* Add a soft wash of color behind the page content */
+    background-color: #704682;
+    background-image:
+    radial-gradient(ellipse at top left, #f3eafa, transparent 55%),
+    radial-gradient(ellipse at top right, #f3eafa, transparent 55%),
+    radial-gradient(ellipse at bottom right, #f1cfd9, transparent 50%),
+    radial-gradient(ellipse at bottom left, #ffeff4, transparent 50%);
     color: #302238;
     font-family: Arial, sans-serif;
     line-height: 1.6;
+
 }
 
 main {
@@ -58,6 +68,8 @@ a {
     color: #68256d;
 }
 
+/* this shows which link is selected when someone uses the keyboard*/
+
 a:focus-visible,
 summary:focus-visible {
     outline: 3px solid #a65030;
@@ -85,10 +97,11 @@ summary:focus-visible {
 
 
 .site-name {
-    font-family: Georgia, serif;
-    font-size: 21px;
-    font-weight: bold;
-    text-decoration: none;
+  font-family: "Oooh Baby", cursive;
+  font-weight: 400;
+  font-size: 36px;
+  font-style: normal;
+  text-decoration: none;
 }
 
 .primary-menu {
@@ -224,10 +237,23 @@ details p {
     gap: 6px;
 }
 
+.design-styles .content-card {
+    background: linear-gradient(135deg, #fff7fa, #f6f0ff);
+    border: 2px solid #e2c9eb;
+    border-radius: 18px;
+}
+
+.design-styles h3::after {
+    content: " ✦ ✧";
+    color: #865197;
+}
 
 
-/* Tablet and Mobile*/
 
+
+/* Tablet and Mobile */
+/* shows 2 cards per row for mobile */
+/* Built the mobile site version first to ensure it auto fit to the screen rather than desktop*/
 
 @media (min-width: 640px) {
     .header-content,
@@ -268,7 +294,35 @@ details p {
     margin: 0 auto 12px;
 }
 
-/* Desktop */
+/*  this is for the scrollbar slider */
+.photo-slider {
+    display: flex;
+    width: 100%;
+    gap: 56px;
+    overflow-x: auto; /* this allows the gallery to scroll and snap makes it auto center the next picture*/
+    scroll-snap-type: x mandatory; /* this is to set the bar on the bottom */
+}
+/* Gives each photo their own slide to keep the whole design visible*/
+.photo-slider .gallery-photo {
+    flex: 0 0 100%;
+    width: 100%;
+    max-width: 100%;
+    height: 275px;
+    margin: 0;
+    object-fit: contain;
+    scroll-snap-align: start;
+}
+
+.gallery-hint {
+    font-size: 14px;
+    text-align: center;
+}
+
+.info-photo {
+    border-radius: 12px;
+}
+
+/* On wider screens, fit four service cards or three gallery cards in a row. */
 @media (min-width: 1024px) {
     h1 {
         font-size: 58px;

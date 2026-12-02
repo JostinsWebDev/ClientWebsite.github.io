@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Gallery | Enchanting Expressions</title>
     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Oooh+Baby&display=swap" rel="stylesheet">
 </head>
 <body>
     <header class="site-header">
@@ -25,7 +26,8 @@
     <main class="page-width">
         <h1>Gallery</h1>
 
-        <section class="content-section">
+        <section class="section design-styles">
+            <!--group photos for the types of designs Mack offers-->
             <h2>Design styles</h2>
             <p>
                 See the types of designs Mack offers, or
@@ -36,34 +38,77 @@
             <ul class="card-list gallery-list">
                 
                 <li class="content-card">
-                    <img src="gallery/IMG_7956.jpg">
                     <h3>Face painting</h3>
 
+                    <!--keep the photos together to swipe/scroll thru-->
+                    <!--The class set in each img allows for the scroll/swipe to snap rather than be smooth rolling-->
+                    <!--it also allows for the spacing to be full center automatically for the images rather than trying to gap/pad them-->
+
+                    <div class="photo-slider" tabindex="0" role="region">  <!-- setting a scrollbar function -->
+                    <img class="gallery-photo" src="gallery/face/solarsystem.png" alt="Solar system face-paint">
+                    <img class="gallery-photo" src="gallery/face/autumnflower.png" alt="Autumn flower face-paint" loading="lazy">
+                    <img class="gallery-photo" src="gallery/face/tiger.png" alt="Tiger face-paint" loading="lazy">
+                    
+                    </div>
+                    <p class="gallery-hint">Swipe or Scroll</p>   
+        
                     <p>Choose a face paint design for your event or request a custom theme.</p>
                 </li>
-
+                <!--The photo slider is used in each to seperate each box and allow scrolling/swiping-->
                 <li class="content-card">
                     <h3>Body paint</h3>
+                    <div class="photo-slider" tabindex="0" role="region">
+                    <img class="gallery-photo" src="gallery/body/spider.png" alt="Spider body-paint">
+                    <img class="gallery-photo" src="gallery/body/eye.png" alt="Spider eye body-paint" loading="lazy">
+                    <img class="gallery-photo" src="gallery/body/vineflower.png" alt="Vine flower body-paint" loading="lazy">
+                    </div>
+                    <p class="gallery-hint">Swipe or Scroll</p>
+
                     <p>Ask about designs painted on arms, hands, or legs.</p>
                 </li>
 
                 <li class="content-card" >
                     <h3>Glitter bar</h3>
+                    <div class="photo-slider" tabindex="0" role="region">
+                     <img class="gallery-photo" src="gallery/glitter/glitter-bar1.png" alt="Purple glitter bar">
+                     <img class="gallery-photo" src="gallery/glitter/glitter.png" alt="Blue glitter bar" loading="lazy">
+                    </div>
+                    <p class="gallery-hint">Swipe or Scroll</p>
+
                     <p>Choose from glitter freckles, swishes, or hair glitter.</p>
                 </li>
 
                 <li class="content-card" >
                     <h3>Halloween</h3>
+                    <div class="photo-slider" tabindex="0" role="region">
+                     <img class="gallery-photo" src="gallery/halloween/IT1.png" alt="IT face-paint">
+                     <img class="gallery-photo" src="gallery/halloween/pumpkin.png" alt="Pumpkin face-paint" loading="lazy">
+                     <img class="gallery-photo" src="gallery/halloween/half-face.png" alt="Halloween half-face-painting" loading="lazy">
+                    </div>
+                    <p class="gallery-hint">Swipe or Scroll</p>
+
                     <p>Ask about face paint to match a costume or party theme.</p>
                 </li>
 
                 <li class="content-card">
                     <h3>UV glow paint</h3>
+                    <div class="photo-slider" tabindex="0" role="region">
+                     <img class="gallery-photo" src="gallery/uv/UV2.png" alt="Multi-colored UV face-paint">
+                     <img class="gallery-photo" src="gallery/uv/UV1.png" alt="Blue UV face-paint" loading="lazy">
+                    </div>
+                    <p class="gallery-hint">Swipe or Scroll</p>
+
                     <p>Ask Mack about glow paint options for your event.</p>
                 </li>
 
                 <li class="content-card">
                     <h3>Custom designs</h3>
+                    <div class="photo-slider" tabindex="0" role="region">
+                     <img class="gallery-photo" src="gallery/custom/custom1.png" alt="Custom face-paint">
+                     <img class="gallery-photo" src="gallery/custom/crown.png" alt="Crown face-paint" loading="lazy">
+                    </div>
+                    <p class="gallery-hint">Swipe or Scroll</p>
+
                     <p>Share your theme or design idea when you get in touch.</p>
                 </li>
             </ul>
