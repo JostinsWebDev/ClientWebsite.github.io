@@ -1,17 +1,20 @@
 * {
     box-sizing: border-box;
 }
-/*this selects all elements and I used border box to allow for padding and borders to count toward the width*/
+/* This selects all elements and I used border box to allow for padding and borders to count toward the width*/
 
-
+/* Gives the body a height to measure its 100% minimum height against */
+html {
+    height: 100%
+}
 
 body {
-    min-height: 100px;
+    min-height: 100%;
     margin: 0;
     display: flex;
     flex-direction: column;
     /* Add a soft wash of color behind the page content */
-    background-color: #704682;
+    background-color: #9e81aa;
     background-image:
     radial-gradient(ellipse at top left, #f3eafa, transparent 55%),
     radial-gradient(ellipse at top right, #f3eafa, transparent 55%),
@@ -68,7 +71,7 @@ a {
     color: #68256d;
 }
 
-/* this shows which link is selected when someone uses the keyboard*/
+/* This shows which link is selected when someone uses the keyboard*/
 
 a:focus-visible,
 summary:focus-visible {
@@ -252,7 +255,7 @@ details p {
 
 
 /* Tablet and Mobile */
-/* shows 2 cards per row for mobile */
+/* Shows 2 cards per row for mobile */
 /* Built the mobile site version first to ensure it auto fit to the screen rather than desktop*/
 
 @media (min-width: 640px) {
@@ -294,7 +297,7 @@ details p {
     margin: 0 auto 12px;
 }
 
-/*  this is for the scrollbar slider */
+/*  This is for the scrollbar slider */
 .photo-slider {
     display: flex;
     width: 100%;
