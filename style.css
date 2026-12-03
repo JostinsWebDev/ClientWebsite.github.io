@@ -14,16 +14,21 @@ body {
     display: flex;
     flex-direction: column;
     /* Add a soft wash of color behind the page content */
-    background-color: #9e81aa;
-    background-image:
-    radial-gradient(ellipse at top left, #f3eafa, transparent 55%),
-    radial-gradient(ellipse at top right, #f3eafa, transparent 55%),
-    radial-gradient(ellipse at bottom right, #f1cfd9, transparent 50%),
-    radial-gradient(ellipse at bottom left, #ffeff4, transparent 50%);
+    /*background-image: url("gallery/background.png"); */
+    
+    background-image:linear-gradient(#f3eafa99, #f3eafa99), url("gallery/background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
     color: #302238;
     font-family: Arial, sans-serif;
     line-height: 1.6;
 
+}
+.transparent-box {
+  background-image: url("gallery/background.png");
+  opacity: 0.7; /* 50% transparent */
 }
 
 main {
@@ -221,8 +226,9 @@ details p {
 
 /* Contact page */
 .event-details {
-    padding-left: 22px;
-}
+    padding-right: 22px;
+    
+} 
 
 .email-address {
     margin-top: 8px;
@@ -364,4 +370,33 @@ details p {
 .service-cards .content-card:focus-within {
     transform: translateY(-4px);
     box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.booking-form {
+    display: flex;
+    flex-direction: column;
+    max-width: 560px;
+    gap: 8px;
+}
+
+.booking-form > input,
+.booking-form textarea {
+    padding: 10px;
+    margin-bottom: 8px;
+    border: 1px solid #865197;
+    border-radius: 6px;
+    font: inherit;
+}
+
+.event-choices {
+    margin: 4px 0 12px;
+    padding: 12px;
+    border: 1px solid #865197;
+    border-radius: 6px;
+}
+
+.event-choices label {
+    display: block;
+    padding: 4px 0;
+    cursor: pointer;
 }

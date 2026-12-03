@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,7 +8,9 @@
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Oooh+Baby&display=swap" rel="stylesheet">
 </head>
+
 <body>
+
     <header class="site-header">
         <div class="page-width header-content">
             <a class="site-name" href="index.html">Enchanting Expressions</a>
@@ -28,12 +31,42 @@
 
         <section class="content-section">
             <h2>Ask about your event</h2>
-            <p>
+
+            <form class="booking-form" action="mailto:enchantingexpressionspainting@gmail.com" method="post"
+                enctype="text/plain">
+
+                <label for="guest-name">Name</label>
+                <input type="text" id="guest-name" name="Name" autocomplete="name" required>
+
+                <label for="guest-phone">Phone number</label>
+                <input type="tel" id="guest-phone" name="Phone" autocomplete="tel">
+
+                <label for="guest-email">Email</label>
+                <input type="email" id="guest-email" name="Email" autocomplete="email" required>
+
+                <fieldset class="event-choices">
+                    <legend>What type of event are you planning?</legend>
+                    <label><input type="radio" name="Event" value="Birthday party" required> Birthday party</label>
+                    <label><input type="radio" name="Event" value="Festival or fair"> Festival or fair</label>
+                    <label><input type="radio" name="Event" value="Fundraiser"> Fundraiser</label>
+                    <label><input type="radio" name="Event" value="Other event"> Other event</label>
+                </fieldset>
+
+                <label for="event-description">Tell me about your event</label>
+                <textarea id="event-description" name="Description" rows="5"
+                    placeholder="Include your date, location, and estimated guest count." required></textarea>
+
+                <button class="booking-link" type="submit">Open email draft</button>
+            </form>
+        </section>
+
+
+        <!--  <p>
                 Email me here with your event details to check availability
                 and get a quote.
             </p>
 
-            <ul class="event-details">
+           <ul class="event-details">
                 <li>Event date and location</li>
                 <li>Type of event and estimated guest count</li>
                 <li>Services you’re interested in</li>
@@ -45,7 +78,7 @@
             </a>
             <p class="email-address">enchantingexpressionspainting@gmail.com</p>
         </section>
-
+        -->
         <section class="content-section">
             <h2>Find me on social media</h2>
 
@@ -67,8 +100,9 @@
                 Enchanting Expressions Face Painting by Mack<br>
                 Springfield, Missouri
             </p>
-            
+
         </div>
     </footer>
 </body>
+
 </html>
